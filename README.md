@@ -6,8 +6,7 @@ Built this to get past the theory and actually feel what deploying AI on embedde
 
 ## Demo
 
-https://github.com/AmineJml/AcceleratorSense/raw/main/assets/demo.mp4
-
+https://github.com/user-attachments/assets/353f5865-2e53-49e0-aba0-8aaf891d828f
 
 ## Hardware
 
