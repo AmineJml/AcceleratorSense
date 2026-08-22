@@ -36,16 +36,16 @@ https://github.com/user-attachments/assets/353f5865-2e53-49e0-aba0-8aaf891d828f
 - CMSIS-PACK to integrate the model into the STM32 project
 
 > Note: Claude was used as a coding assistant throughout the project.
-
+> 
 ## Model
 
 - Input: 1000ms window of 3-axis accelerometer data at 100 Hz (300 samples)
 - DSP: spectral features (63 features)
-- Classifier: small dense NN (20 → 10 → 4), int8 quantized
+- Classifier: small dense NN (20 → 10 → 4), float32
 - Classes: idle, moving, shaking, tapping
 - Training accuracy: 99.5%
 - Test accuracy: 91.26%
-- Memory: 1.7 KB RAM, ~15.5 KB flash for the model
+- Memory: 1.7 KB RAM, ~16.6 KB flash for the model
 - Inference: 5 ms (4 ms DSP, 1 ms classifier)
 
 [View the model, data, and training on Edge Impulse](https://studio.edgeimpulse.com/studio/1086094)
@@ -76,6 +76,6 @@ https://github.com/user-attachments/assets/353f5865-2e53-49e0-aba0-8aaf891d828f
 
 ## Repo Structure
 
-- `/AccSense` — main STM32 project running the model
-- `/AccelSampling` — separate firmware used only to stream accel data for training
+- `/AccSense` - main STM32 project running the model
+- `/AccelSampling` - separate firmware used only to stream accel data for training
 
